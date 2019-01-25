@@ -1,2 +1,2 @@
 Welcome to the aad-pod-identity wiki!
-* Release criterion
+* [Release criterion](https://github.com/Azure/aad-pod-identity/wiki/Release-Criterion)
