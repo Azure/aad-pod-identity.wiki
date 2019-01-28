@@ -36,7 +36,7 @@ NMI is the component which intercepts the network traffic and does the token que
 
 ## Increasing the verbosity of the logs
 
-The deployment specification for the MIC and NMI contains the command line arguments for running the respective binaries. We need to add --v=6 onto those lines to increase the verbosity. Here is an example of modified 
+The deployment specification for the MIC and NMI contains the command line arguments for running the respective binaries. We need to add --v=6 onto those lines to increase the verbosity and redeploy the pods. Here is an example of modified 
 
  `args:`
  
