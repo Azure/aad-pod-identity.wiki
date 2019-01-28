@@ -7,6 +7,13 @@ NAME       READY     STATUS    RESTARTS   AGE       LABELS
 busybox0   1/1       Running   10         10h       aadpodidbinding=select_it,app=busybox0
 `
 
+## VM user identity assignment
+When aad pod identity is in action, it would assign the identity to underlying vm where the pod is deployed as per the binding specified. We can check if the identity is assigned by running the following:
+`
+az vm identity show -n <vm name> -g <resource group>
+`
+In the output the user assigned identities indicate indicates whether the user identity got updated on the vm.
+
 ## Current system state:
 The following commands will present the current state of the system:
 
