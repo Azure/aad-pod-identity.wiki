@@ -28,11 +28,16 @@ The following commands will present the current state of the system:
 3. kubectl get AzureAssignedIdentities --all-namespaces -o yaml
    If any of the pods match with the binding label, then a new AzureAssignedIdentity object is created. The command will help us understand the state of AzureAssignedIdentity.
 
+Note: Currently we don't have a filter in the get commands. Its recommended to remove the Azure related ids and replace them with <redacted> tags before reporting on GitHub.
+
+
 ## Component logs
 
 MIC maintains a state machine which is triggered every time there is a change in the state of the system - pod getting assigned on a node, a new AzureIdentity getting created, a new AzureIdentityBinding getting created etc.  and then creates or deletes AzureAssignedIdentity based on the current state. In case of user assigned identity, it then does the required action to assign the user identity to the underlying vm. The logs from this pod will give us clues on whether a binding match was made, any errors in assigned the identity to vm etc.
 
 NMI is the component which intercepts the network traffic and does the token query operations on behalf of the applications. It queries MIC to figure out which identity should be used for a given pod based on it IP address. The logs from NMI will give clues on whether - the application request for token had resulted in a match of the user identity,  the errors it received when trying to fetch the token etc.
+
+Note: Currently we don't have a filter in the logs. Its recommended to remove the Azure related ids and replace them with <redacted> tags before reporting on GitHub.
 
 ## Increasing the verbosity of the logs
 
@@ -47,3 +52,5 @@ The deployment specification for the MIC and NMI contains the command line argum
   `- "--v=6"`
 
 You can also perform the same action by doing an kubectl edit on the pod deployment.
+
+Note: Currently we don't have a filter in the logs. Its recommended to remove the Azure related ids and replace them with <redacted> tags before reporting on GitHub.
