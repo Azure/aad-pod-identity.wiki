@@ -1,19 +1,24 @@
 ## Pod Labels
 One of the common issues seen is the label not properly assigned to the pod. Here is a quick way to check the label is proper:
 
-`
+```
 $ kubectl get po busybox0 --show-labels
 NAME       READY     STATUS    RESTARTS   AGE       LABELS
 busybox0   1/1       Running   10         10h       aadpodidbinding=select_it,app=busybox0
-`
+```
 
 ## VM user identity assignment
-When aad pod identity is in action, it would assign the identity to underlying vm where the pod is deployed as per the binding specified. We can check if the identity is assigned by running the following:
+When aad pod identity is in action, it would assign the identity to underlying vm where the pod is deployed as per the binding specified. We can check if the identity is assigned by running the following - 
 
-`
+with VMAs:
+```
 az vm identity show -n <vm name> -g <resource group>
-`
+```
 
+with VMSS:
+```
+az vmss identity show -g <resource group> -n <scale set name>
+```
 In the output of the above command, the **_userAssignedIdentities_** indicate whether the user identity got updated on the vm.
 
 ## Current system state:
