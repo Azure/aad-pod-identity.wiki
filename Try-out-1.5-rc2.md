@@ -1,6 +1,6 @@
 ## 1.5-rc2
 
-As part of our official 1.5 release that's coming soon, we have made `1.5-rc2` available for testing and feedback. The following file contains the deployment manifest for trying out the rc - `kubectl apply -f `
+As part of our official 1.5 release that's coming soon, we have made `1.5-rc2` available for testing and feedback. The following file contains the deployment manifest for trying out the rc - `kubectl apply -f https://raw.githubusercontent.com/Azure/aad-pod-identity/master/deploy/infra/master/replicaset/deployment-rbac.yaml`
 
 ### Features and improvements included:
 1. Support for system assigned identity clusters.
