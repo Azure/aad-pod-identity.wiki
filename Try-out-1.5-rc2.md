@@ -11,6 +11,9 @@ As part of our official 1.5 release that's coming soon, we have made `1.5-rc2` a
 6. Retries in NMI for more resilient token fetching.
 7. Update to latest azure sdk.
 8. Application whitelisting capability.
-9. Other bug fixes and improvements.
+9. Enable caching to reduce load on kube-api server.
+10. Ability to use separate service principal instead of cluster service principal(`azure.json`).
+11. Cleanup iptable rules and chains on exit.
+11. Other bug fixes and improvements.
 
 _Please try it out and provide feedback/open issues_.
